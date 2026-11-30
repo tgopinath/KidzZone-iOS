@@ -21,7 +21,7 @@ struct ContentView: View {
                         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
                         .accessibilityHidden(true)
                     ProgressView()
-                        .accessibilityLabel("KidZ Zone is loading")
+                        .accessibilityLabel("KidZone is loading")
                 }
             }
 
@@ -29,7 +29,7 @@ struct ContentView: View {
                 ContentUnavailableView {
                     Label("You're offline", systemImage: "wifi.slash")
                 } description: {
-                    Text("KidZ Zone needs the internet. Check your connection, then try again.")
+                    Text("KidZone needs the internet. Check your connection, then try again.")
                 } actions: {
                     Button("Try Again") {
                         failed = false

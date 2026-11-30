@@ -1,7 +1,7 @@
 import SwiftUI
 import AVFoundation
 
-/// KidZ Zone for iPhone: a native shell around the live web app at https://kidz-zone-mu.vercel.app/.
+/// KidZone for iPhone: a native shell around the live web app at https://kidz-zone-mu.vercel.app/.
 /// The page recognises this shell (window.KolamShell and the "KidZZone-iOS" user-agent token) and
 /// switches to its iOS look from the Kolam iOS kit: navigation bar with large titles, tab bar, iOS controls.
 /// In Safari or any other browser the same site keeps its Kolam web look.

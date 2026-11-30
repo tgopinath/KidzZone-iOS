@@ -2,7 +2,7 @@ import SwiftUI
 import WebKit
 import SafariServices
 
-/// The live KidZ Zone web app in a WKWebView, set up to behave like a native iPhone app:
+/// The live KidZone web app in a WKWebView, set up to behave like a native iPhone app:
 /// edge swipe to go back, inline media, sound without a tap first, haptics from the page,
 /// JavaScript alerts as iOS alerts, and outside links in Safari's in-app viewer.
 /// Generated from the Kolam iOS shell template (kolam-design-system/ios/shell-template).
@@ -65,7 +65,7 @@ struct AppWebView: UIViewRepresentable {
         let boldText = UIAccessibility.isBoldTextEnabled ? "true" : "false"
         let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0"
         return """
-        window.KolamShell = { platform: 'ios', app: 'KidZ Zone', version: '\(version)', nativeBack: true,
+        window.KolamShell = { platform: 'ios', app: 'KidZone', version: '\(version)', nativeBack: true,
           reduceTransparency: \(reduceTransparency), boldText: \(boldText) };
         """
     }

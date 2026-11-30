@@ -178,9 +178,9 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "KidZZone-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "KidZ Zone";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "KidZ Zone uses the microphone only when you tap a microphone button.";
-				INFOPLIST_KEY_NSCameraUsageDescription = "KidZ Zone uses the camera only when you choose to take a photo.";
+				INFOPLIST_KEY_CFBundleDisplayName = "KidZone";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "KidZone uses the microphone only when you tap a microphone button.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "KidZone uses the camera only when you choose to take a photo.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Your words are turned into text so you can search by voice.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -211,9 +211,9 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "KidZZone-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "KidZ Zone";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "KidZ Zone uses the microphone only when you tap a microphone button.";
-				INFOPLIST_KEY_NSCameraUsageDescription = "KidZ Zone uses the camera only when you choose to take a photo.";
+				INFOPLIST_KEY_CFBundleDisplayName = "KidZone";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "KidZone uses the microphone only when you tap a microphone button.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "KidZone uses the camera only when you choose to take a photo.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Your words are turned into text so you can search by voice.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

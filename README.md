@@ -1,6 +1,6 @@
-# KidZ Zone for iPhone
+# KidZone for iPhone
 
-A SwiftUI WKWebView shell (iOS 17+) around the live KidZ Zone web app, https://kidz-zone-mu.vercel.app.
+A SwiftUI WKWebView shell (iOS 17+) around the live KidZone web app, https://kidz-zone-mu.vercel.app.
 Inside it the page switches to Apple's Human Interface Guidelines look from the shared Kolam iOS kit: large titles,
 a Liquid Glass tab bar (Home, Learn, Play, Explore, Progress), back buttons with inline titles and haptics. The tab
 bar hides while a game runs. The Android app uses Material 3 instead and the website keeps its Kolam look.
